@@ -356,6 +356,10 @@ h2 em { font-style: normal; color: #6c7178; }
     .radar .source { font-size: 9px; line-height: 13px; padding: 6px 0 0; }
 }
 </style>
+<style>
+/* iOS Home Screen app: with a translucent status bar the viewport starts one status bar short, leaving a band under the page. A page at least screen-tall gets the full viewport. */
+@media (display-mode: standalone), (display-mode: fullscreen) { html { min-height: min(100lvh, calc(100% + env(safe-area-inset-top))); } }
+</style>
 </head>
 <body>
 <div id="root"></div>
