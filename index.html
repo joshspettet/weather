@@ -7,7 +7,6 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Weather">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="theme-color" content="#0b0c0e">
 <meta name="color-scheme" content="dark">
 <meta name="robots" content="noindex, nofollow">
@@ -357,8 +356,6 @@ h2 em { font-style: normal; color: #6c7178; }
 }
 </style>
 <style>
-/* iOS Home Screen app: with a translucent status bar the viewport starts one status bar short, leaving a band under the page. A page at least screen-tall gets the full viewport. */
-@media (display-mode: standalone), (display-mode: fullscreen) { html { min-height: min(100lvh, calc(100% + env(safe-area-inset-top))); } }
 </style>
 </head>
 <body>
